@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "description": "almostAGI task queue \u2014 fuente de verdad del trabajo pendiente",
+  "tasks": [
+    {
+      "id": "example-task",
+      "title": "Ejemplo: mi objetivo",
+      "status": "in_progress",
+      "priority": 5,
+      "created": "2026-08-01T00:00:00Z",
+      "updated": "2026-08-01T00:00:00Z",
+      "steps": [
+        {
+          "name": "Paso 1",
+          "done": false
+        }
+      ],
+      "notes": "",
+      "eval_date": null,
+      "retry_date": null
+    }
+  ]
+}
