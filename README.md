@@ -78,7 +78,7 @@ Tu agente (Hermes/Claude Code/Codex/etc.) es brillante pero **reactivo**: espera
 
 ### 1. Clona
 ```bash
-git clone https://github.com/tu-usuario/almostagi.git ~/almostagi
+git clone https://github.com/egarcia-st/almostAGI.git ~/almostagi
 ```
 
 ### 2. Instala (script)
